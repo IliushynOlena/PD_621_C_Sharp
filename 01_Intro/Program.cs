@@ -1,11 +1,51 @@
-﻿using System.Text;
+﻿using System.Reflection.Metadata.Ecma335;
+using System.Text;
 
 namespace _01_Intro
 {
     class Program
     {
+        static void Literals()
+        {
+            Console.WriteLine((10).GetType());//int
+            Console.WriteLine((1000L).GetType());//long
+            Console.WriteLine((10.2f).GetType());//float
+            Console.WriteLine((15.55).GetType());//double
+            Console.WriteLine((55.444m).GetType());//decimal
+            Console.WriteLine((100000000UL).GetType());//unsigned long
+        }
+        static void ConsoleMethods()
+        {
+            Console.Title = "My first program";
+            Console.BackgroundColor = ConsoleColor.Green;
+            Console.ForegroundColor = ConsoleColor.Black;
+            Console.WriteLine("Hello world");
+            int lenght = "LKJDlkjksdjgksdj kdj lkdsj ldfkjhdklj lkjhk dljhkldjh kdjg kjdkfjl".Length;
+
+            Console.SetWindowSize(lenght + 2, 8);
+            Console.WriteLine("LKJDlkjksdjgksdj kdj lkdsj ldfkjhdklj lkjhk dljhkldjh kdjg kjdkfjl");
+            Console.WriteLine($"Input Encoding : {Console.InputEncoding.ToString()}");
+            Console.WriteLine($"Output Encoding : {Console.OutputEncoding.ToString()}");
+
+            Console.WriteLine($"In NUM LUCK turned on : {Console.NumberLock.ToString()}");
+            Console.WriteLine($"In CAPS LUCK turned on : {Console.CapsLock.ToString()}");
+
+            string message = Console.ReadLine()!;
+            Console.WriteLine("You enter message " + message);
+
+            Console.Beep(500, 400);
+            Console.Clear();
+    
+            Console.WriteLine("You enter message " + message);
+
+
+
+        }
         static void Main(string[] args)
         {
+            //Literals();
+            ConsoleMethods();
+            /*
             Console.WriteLine("Hello, World!");
 
             //Console console = new Console();
@@ -89,9 +129,58 @@ namespace _01_Intro
             // ------------- 3 ------------- null conditional operator
             res = res??"Empty";
 
+            Random random = new Random();
+            Console.WriteLine(random.NextDouble());//0....1
+            Console.WriteLine(Math.Round(random.NextDouble(),2));//0....1
+            Console.WriteLine(random.Next());//0....maxInt
+            Console.WriteLine(random.Next(100));//0....99
+            Console.WriteLine(random.Next(100,500));//0....99
+            for (int i = 0; i < 10; i++) 
+            {
+                Console.WriteLine(random.Next(10, 70));
+            }
+
+            if (3 > 8) 
+            {
+                //Console.WriteLine(">");
+            }
+            else
+            {
+                Console.WriteLine("<");
+            }
+            /*
+            for (int i = 0; i < 10; i++)
+            {
+
+            }
+            while (true) { }
+
+            do
+            {
+
+            } while (true);
+            string key;
+            switch (key)
+            {
+                case "1":
+                    break;
+                default:
+            }
+            */
+            /*
+            ConsoleKeyInfo key = Console.ReadKey();
+            if( key.Key == ConsoleKey.F12)
+            {
+                Console.WriteLine("Enter F12");
+            }
+            
+            */
+
 
 
 
         }
+
+
     }
 }
