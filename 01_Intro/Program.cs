@@ -41,10 +41,29 @@ namespace _01_Intro
 
 
         }
+
+        static void FormatString()
+        {
+            Console.OutputEncoding = Encoding.Unicode;
+            Console.WriteLine("Hello world \nHello world\nHello worldHello world");
+            Console.WriteLine(@"Hello world
+                                 Hello world
+                                     Hello world
+                                        Hello world
+                                            Hello world");
+            Console.WriteLine(@"D:\\Study\Project1\start.exe");
+            string name = "Bob";
+            int day = 19;
+            bool isValid = true;
+            Console.WriteLine(name + " " + day + 10 + " " + isValid);
+            Console.WriteLine($"Hello, {name}.\nI have birthday  {day} day of month.{isValid}");
+            Console.WriteLine(@$"Hello, {name}.\nI have birthday  {day} day of month.{isValid}");
+        }
         static void Main(string[] args)
         {
             //Literals();
-            ConsoleMethods();
+            //ConsoleMethods();
+            FormatString();
             /*
             Console.WriteLine("Hello, World!");
 
