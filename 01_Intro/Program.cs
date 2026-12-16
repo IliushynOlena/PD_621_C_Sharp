@@ -3,6 +3,15 @@ using System.Text;
 
 namespace _01_Intro
 {
+    class Point
+    {
+        private int x;
+        private int y;
+        public void Print()
+        {
+            Console.WriteLine($"X : {x}. Y : {y}");
+        }
+    }
     class Program
     {
         static void Literals()
@@ -41,7 +50,6 @@ namespace _01_Intro
 
 
         }
-
         static void FormatString()
         {
             Console.OutputEncoding = Encoding.Unicode;
@@ -61,9 +69,12 @@ namespace _01_Intro
         }
         static void Main(string[] args)
         {
+            Point point = new Point();//references type
+            point.Print();
+            Console.WriteLine(point);
             //Literals();
             //ConsoleMethods();
-            FormatString();
+            //FormatString();
             /*
             Console.WriteLine("Hello, World!");
 

@@ -4,4 +4,5 @@
   <Project Path="02_ArraysNew/02_ArraysNew.csproj" Id="b7462e86-071e-4fc5-915c-0e76b6016b11" />
   <Project Path="03_02_StringBuilder/03_02_StringBuilder.csproj" Id="cc67a6e7-01b4-4b0d-9cf4-768cc3dc5542" />
   <Project Path="03_String/03_String.csproj" Id="1701c550-b248-4f57-84fe-b37264735563" />
+  <Project Path="04_IntroToOOP/04_IntroToOOP.csproj" Id="81b2b8c9-5354-471d-aea5-2f760a9655a3" />
 </Solution>
