@@ -34,7 +34,7 @@ partial class Point
         if (newY > 0)
             this.y = newY;
         else
-            this.y = 0;
+            this.y = 0; return new Exception();
     }
     public int getX() { return x; }
     public int getY() { return y; }

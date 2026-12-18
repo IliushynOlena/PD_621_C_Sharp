@@ -1,5 +1,7 @@
 ﻿
 
+using System.ComponentModel.DataAnnotations;
+
 Point point = new Point(10,15);//references type
 point.Print();
 Console.WriteLine(point.ToString());
@@ -19,6 +21,10 @@ Console.WriteLine(point.Type);
 point.Print();
 
 point.NewPrint();
+
+
+point.X = 55;//set
+Console.WriteLine(point.X);//get
 
 Point[] points = new Point[5];
 points[0] = new Point(10, 10);
@@ -122,6 +128,8 @@ partial class Point
         X = x;//set  //setX(x);
         Y = y;//setY(y);
         count++;
+
+        this.x = x;
     }
    
    
